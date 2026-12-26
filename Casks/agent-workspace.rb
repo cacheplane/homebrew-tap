@@ -1,6 +1,6 @@
 cask "agent-workspace" do
-  version "0.1.1"
-  sha256 "39d527d16ae6e50de93eb382f9e5ee27b9c965beedf9963b3d073add8a701778"
+  version "0.1.2"
+  sha256 "33cb91c5f956cefb5ca5ae09c59443d90d5c68b1fa7f61345476fdbd584735ce"
 
   url "https://github.com/cacheplane/b4app/releases/download/mac-v#{version}/Agent-Workspace-#{version}.zip"
   name "Agent Workspace"
