@@ -1,11 +1,11 @@
 cask "agent-workspace" do
-  version "0.1.5"
-  sha256 "f717bddcca438998c780dd49f78463619e023a017f13cd6052b9118752d6c108"
+  version "0.1.6"
+  sha256 "3d00b541806380865c41bc8dc1701ed265c894309639e1b8a078190315863e0c"
 
   url "https://github.com/cacheplane/b4app/releases/download/mac-v#{version}/Agent-Workspace-#{version}.zip"
   name "Agent Workspace"
   desc "Workspace for Codex, Claude Code, and B4 agent conversations"
-  homepage "https://b4.run/app/download"
+  homepage "https://b4.run/app"
 
   livecheck do
     url :url
